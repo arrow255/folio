@@ -1,7 +1,7 @@
 import QtQuick
+import Folio 1.0
 import QtQuick.Controls
 import QtQuick.Layouts
-import Folio 1.0
 import "Format.js" as Format
 
 // Home's folders, pinned folders, views, drives and plugins' sections. The one holding the current folder stays lit while you
